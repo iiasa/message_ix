@@ -34,11 +34,6 @@ All changes
   - `Pandas 3.0.0 <https://pandas.pydata.org/pandas-docs/stable/whatsnew/v3.0.0.html>`_,
     released 2026-01-21 (:pull:`1001`).
 
-- Reduce GAMS model generation time for scenarios with many nodes by assigning the non-negativity default on ``ACT`` through sparse set iteration (:pull:`1023`).
-- :mod:`message_ix` is tested and compatible with `Python 3.14 <https://www.python.org/downloads/release/python-3140/>`__ (:pull:`985`).
-- Support for Python 3.9 is dropped (:pull:`985`), as it has reached end-of-life.
-- :mod:`message_ix` is tested and compatible with `Pandas 3.0.0 <https://pandas.pydata.org/pandas-docs/stable/whatsnew/v3.0.0.html>`_,
-  released 2026-01-21 (:pull:`1001`).
 - Add representation of commodity flows associated with construction and retirement of technology capacity (:pull:`451`, :pull:`1003`).
 
   - New parameters
@@ -54,6 +49,11 @@ All changes
     See :meth:`.MESSAGE.initialize`.
   - Revise :ref:`equation_commodity_balance_aux` to include input and output flows based on |CAP| and |CAP_NEW|.
   - New :class:`.MESSAGE` / :meth:`.Scenario.solve` option :py:`cap_comm=True` to enable this representation.
+
+- GAMS implementation of MESSAGE:
+
+  - Fix GDX output file compression on MacOS and Linux (:pull:`965`).
+  - Reduce model generation time for scenarios with many nodes (:pull:`1023`, :issue:`1022`).
 
 - The former module :py:`message_ix.models` is split to distinct submodules (:pull:`972`):
 
@@ -71,11 +71,6 @@ All changes
 - Document :ref:`how to run a local PostgreSQL instance <install-postgres>`
   for local testing using :class:`ixmp.IXMP4Backend <ixmp.backend.ixmp4.IXMP4Backend>` (:pull:`981`).
 - Improve type hinting (:pull:`963`).
-- Fix capitalization in auxiliary_settings.gms to enable GDX output file compression on MacOS and Linux. (:pull:`965`) 
-
-All changes
------------
-
 - Improve the :file:`westeros_report.ipynb` tutorial :doc:`tutorial <tutorials>`
   for the 2025-06 MESSAGEix Training Workshop (:pull:`953`).
 
