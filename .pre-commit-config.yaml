@@ -23,7 +23,7 @@ repos:
 
 # GitHub Actions workflows
 - repo: https://github.com/pre-commit/pre-commit-hooks
-  rev: v5.0.0
+  rev: v6.0.0
   hooks:
   - id: check-yaml
     name: Validate GitHub Actions workflow YAML
@@ -34,5 +34,5 @@ repos:
     name: Validate GitHub Actions workflow schema
     language: rust
     entry: action-validator
-    additional_dependencies: [ cli:action-validator:0.6.0 ]
+    additional_dependencies: [ cli:action-validator:0.9.0 ]
     files: '.github/workflows/.*\.ya?ml'
