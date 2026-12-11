@@ -62,7 +62,9 @@ jobs:
       # Also install pytest and packages required for testing. pip and related
       # tools support this via message_ix[testing], but conda does not.
       run: |
-        conda install ${{ matrix.version.spec }} ${{ env.upstream-versions }} pytest asyncssh sphinx
+        conda install \
+          ${{ matrix.version.spec }} ${{ env.upstream-versions }} \
+          asyncssh pytest pytest-xdist sphinx
         conda list
         conda info
 
