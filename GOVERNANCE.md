@@ -9,10 +9,13 @@ For small decisions, the decision may be handled by the [maintainers](#maintaine
 
 ## Maintainers
 
-At the moment, `message_ix` is maintained by @khaeru and @glatterf42.
-This mostly means that they are most active in responding to issues and discussions and perform the housekeeping work as it arises.
-However, given the size of the `message_ix` framework, it is all but impossible to be truly familiar with every aspect of it.
-For this reason, incoming questions may also be answered by various [specialists within our team](#specialists).
+At the moment, the maintainer role for `message_ix` is vacant.
+This mostly means that they are most active in responding to issues and discussions
+and perform the housekeeping work as it arises.
+However, given the size of the `message_ix` framework,
+it is all but impossible to be truly familiar with every aspect of it.
+For this reason,
+incoming questions may also be answered by various [specialists within our team](#specialists).
 
 ## Specialists
 
