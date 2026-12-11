@@ -54,6 +54,7 @@ authors:
   orcid: "https://orcid.org/0000-0003-0307-3515"
 - given-names: Nikolay
   family-names: Kushin
+  website: https://github.com/zikolach
 - given-names: Francesco
   family-names: Lovat
   orcid: "https://orcid.org/0000-0002-4331-980X"
@@ -92,7 +93,6 @@ authors:
   orcid: "https://orcid.org/0000-0003-2049-8531"
 - given-names: Behnam
   family-names: Zakeri
-  affiliation: IIASA
   orcid: "https://orcid.org/0000-0001-9647-2878"
 - given-names: Thomas
   family-names: Zipperle
