@@ -50,6 +50,11 @@ All changes
   - Revise :ref:`equation_commodity_balance_aux` to include input and output flows based on |CAP| and |CAP_NEW|.
   - New :class:`.MESSAGE` / :meth:`.Scenario.solve` option :py:`cap_comm=True` to enable this representation.
 
+- GAMS implementation of MESSAGE:
+
+  - Fix GDX output file compression on MacOS and Linux (:pull:`965`).
+  - Reduce model generation time for scenarios with many nodes (:pull:`1023`, :issue:`1022`).
+
 - The former module :py:`message_ix.models` is split to distinct submodules (:pull:`972`):
 
   - :mod:`message_ix.common` includes :class:`.GAMSModel` and related code.
@@ -66,11 +71,6 @@ All changes
 - Document :ref:`how to run a local PostgreSQL instance <install-postgres>`
   for local testing using :class:`ixmp.IXMP4Backend <ixmp.backend.ixmp4.IXMP4Backend>` (:pull:`981`).
 - Improve type hinting (:pull:`963`).
-- Fix capitalization in auxiliary_settings.gms to enable GDX output file compression on MacOS and Linux. (:pull:`965`) 
-
-All changes
------------
-
 - Improve the :file:`westeros_report.ipynb` tutorial :doc:`tutorial <tutorials>`
   for the 2025-06 MESSAGEix Training Workshop (:pull:`953`).
 
